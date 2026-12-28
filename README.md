@@ -34,8 +34,3 @@ java StackupTest
 ```
 
 To analyze your own assembly, copy an example CSV. The first line sets the gap limits. Each line after that is `name, direction, nominal, plus, minus`, where direction is `1` if the dimension makes the gap bigger and `-1` if it makes it smaller.
-
-## Limitations
-
-- One-dimensional stacks only, with no angles or geometric tolerances such as position or flatness.
-- Assumes each part is normally distributed, centered in its tolerance zone, with the tolerance equal to 3 sigma. Real processes drift, so actual reject rates can be higher.
