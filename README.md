@@ -23,7 +23,7 @@ The tool showed the housing depth causing 48.5% of the variation, so that was th
 
 Uneven tolerances such as `12 +0/-0.12` are converted to an even one, `11.94 ±0.06`.
 
-## Run it
+## How to use
 
 Requires Java 8 or newer.
 
